@@ -16,4 +16,3 @@ logs/
 /src/generated/prisma
 
 /generated/prisma
-config.bat
